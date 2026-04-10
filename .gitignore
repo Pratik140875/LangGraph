@@ -1,0 +1,9 @@
+**Step 4 — Create a `.gitignore` to avoid pushing sensitive files**
+
+Before `git add .`, create a `.gitignore` file in your project root:
+```
+venv/
+.env
+__pycache__/
+*.pyc
+.env.local
